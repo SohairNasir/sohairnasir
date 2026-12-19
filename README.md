@@ -54,14 +54,14 @@ portfolio: -
 
 <div  align="center">
   <img
-    src="https://github-readme-stats.vercel.app/api?username=SohairNasir&show_icons=true&theme=tokyonight&hide_border=true"
-    alt="GitHub statistics"
+    src="https://streak-stats.demolab.com/?user=SohairNasir&theme=tokyonight&hide_border=true"
+    alt="GitHub contribution streak"
   />
   <br />
   
   <img
-    src="https://streak-stats.demolab.com/?user=SohairNasir&theme=tokyonight&hide_border=true"
-    alt="GitHub contribution streak"
+    src="https://github-readme-stats.vercel.app/api?username=SohairNasir&show_icons=true&theme=tokyonight&hide_border=true"
+    alt="GitHub statistics"
   />
 </div>
 
