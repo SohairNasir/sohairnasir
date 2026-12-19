@@ -51,10 +51,24 @@ portfolio: -
 
 ## 📊 GitHub Activity
 
+
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=syedarhamali&theme=tokyonight&hide_border=true" alt="GitHub Streak"/>
+  <img
+    src="https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&theme=tokyonight&hide_border=true"
+    alt="GitHub statistics"
+  />
+  <img
+    src="https://streak-stats.demolab.com/?user=YOUR_GITHUB_USERNAME&theme=tokyonight&hide_border=true"
+    alt="GitHub contribution streak"
+  />
 </p>
 
+<p align="center">
+  <img
+    src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&theme=tokyonight&hide_border=true"
+    alt="Most used programming languages"
+  />
+</p>
 ---
 
 ## 🤝 Connect With Me
