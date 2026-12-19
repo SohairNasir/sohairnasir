@@ -59,7 +59,7 @@ portfolio: -
   />
   <br />
   
-  <img
+  <img align='center'
     src="https://streak-stats.demolab.com/?user=SohairNasir&theme=tokyonight&hide_border=true"
     alt="GitHub contribution streak"
   />
